@@ -48,6 +48,4 @@ Maybe not make it mandatory since everyone’s busy?
 
 ### October 27th, 2021 
 * The project description has been updated yesterday, so any new user stories or updated user stories have been added or updated on Github
-
-### October 27th, 2021 
 * Goals for halfway checkpoints: login, sign up, create, all habits, edit/delete, profile, and today's list + issues with the label **Halfway Checkpoint**
