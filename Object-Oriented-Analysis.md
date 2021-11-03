@@ -1,3 +1,5 @@
+---
+# Part 2
 ![](https://github.com/CMPUT301F21T21/detes/blob/main/wiki_images/Create%20Page.png)
 ![](https://github.com/CMPUT301F21T21/detes/blob/main/wiki_images/Edit%20Page.png)
 ![](https://github.com/CMPUT301F21T21/detes/blob/main/wiki_images/Friends.png)
@@ -6,3 +8,9 @@
 ![](https://github.com/CMPUT301F21T21/detes/blob/main/wiki_images/Sign%20Up.png)
 ![](https://github.com/CMPUT301F21T21/detes/blob/main/wiki_images/User%20List.png)
 ![](https://github.com/CMPUT301F21T21/detes/blob/main/wiki_images/User.png)
+---
+# Part 3
+
+
+
+---
