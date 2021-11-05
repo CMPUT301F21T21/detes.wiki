@@ -25,7 +25,8 @@ Maybe not make it mandatory since everyone’s busy?
 
 ---
 *Clarification:* Difference between habits and habit events
-  * It can be thought of this way: A user can post a habit, and a habit contains some properties such as a comment. These properties can be regarded as habit events. They might have similar requirements (eg. deleting a habit vs deleting a habit event). In terms of the delete example, a user can delete habits directly, but he/she also can only delete comments he/she writes in this comment.
+  * It can be thought of this way: A user can post a habit, and a habit contains some properties such as a comment. These properties can be regarded as habit events. They might have similar requirements (eg. deleting a habit vs deleting a habit event). In terms of the delete example, a user can delete habits directly, but he/she also can only delete comments he/she writes in this comment. 
+*  **SEE MORE CLARIFICATIONS UNDER NOVEMBER 4th**
 ---
 
 ### October 14th, 2021
@@ -54,3 +55,10 @@ Maybe not make it mandatory since everyone’s busy?
 * All have access to the Firebase called ProjectHabits
 * Maybe make use of UID somehow and connect it to habits?
 * Possible Firebase idea → Collection where users are documents → Each user document contains a collection of their habits
+
+### November 4th, 2021 - Some Clarifications
+* As a doer, I want to denote a habit event when I have done a habit as planned [US 02.01.01 - Habit Event #4]
+  * Basically, this story means even though a habit is done, users still can
+modify the habit event.
+  * What does the word DONE mean? → That's up to us...when is a habit considered to be done? When it's done by the end of the day? When the user has done their habit for all the days listed (eg. if they say they will do this habit on Mondays, Wednesdays, Friday)? What happens if a user "lies" about completing a day, even though they didn't, etc?
+  * When the user is done with a habit, they can add some habit events to it, such as an *optional* comment, *optional* photograph, *optional* location for this habit
