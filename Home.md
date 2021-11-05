@@ -1,6 +1,6 @@
 ### Welcome to the detes wiki!
 
-## Team
+# Team
 * Derek
 * Elena 
 * Diana
