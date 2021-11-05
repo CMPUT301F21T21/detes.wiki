@@ -12,5 +12,5 @@
 # Part 3
 ---
 # Part 4
-Coming Soon
+**Coming Soon**
 ---
