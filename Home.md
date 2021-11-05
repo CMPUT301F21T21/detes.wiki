@@ -24,6 +24,8 @@
 * [Storyboard Sequences](https://github.com/CMPUT301F21T21/detes/wiki/Storyboard-Sequences#part-3)
 * [Object-Oriented Analysis using a UML class diagram](https://github.com/CMPUT301F21T21/detes/wiki/Object-Oriented-Analysis#part-3)
 * [Meeting Minutes and Updates](https://github.com/CMPUT301F21T21/detes/wiki/Meeting-Minutes-and-Updates)
-
+---
+### Project Part 4 -- Final Checkpoint
+* Coming Soon
 
 
