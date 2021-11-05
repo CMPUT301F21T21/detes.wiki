@@ -8,7 +8,7 @@
 * Emma
 * Samuel
 
-## Project Description
-* [Project] (https://eclass.srv.ualberta.ca/mod/page/view.php?id=5607055)
+## Project 
+* [Problem Description] (https://github.com/CMPUT301F21T21/detes/wiki/Project-Problem-Description)
 
 
