@@ -1,5 +1,14 @@
 ### Welcome to the detes wiki!
 
 ## Team
-* Diana Le
+* Derek
+* Elena 
+* Diana
+* Tokon
+* Emma
+* Samuel
+
+## Project Description
+* (https://eclass.srv.ualberta.ca/mod/page/view.php?id=5607055)
+
 
