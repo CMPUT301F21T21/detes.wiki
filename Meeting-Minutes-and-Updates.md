@@ -1,4 +1,4 @@
-### October 7th, 2021
+## October 7th, 2021
 * All work for Project part 2 should be on Github
 * Our TA will be added to our Discord chat
 * No executable code is expected to be provided for project part 2
@@ -29,7 +29,7 @@ Maybe not make it mandatory since everyone’s busy?
 *  **SEE MORE CLARIFICATIONS UNDER NOVEMBER 4th**
 ---
 
-### October 14th, 2021
+## October 14th, 2021
 * 2 activities per person (we all start at the same time...no specific deadlines for each of us)
 * Can ask each other for help if needed
 * Remember to constantly communicate with group members who might be working on related activities
@@ -37,7 +37,7 @@ Maybe not make it mandatory since everyone’s busy?
   * Possible time: Thursday at 3pm → see if this works for the TA (let him know through email or Discord)
   * Other possible time: Tuesday after 5pm
 
-### October 16th, 2021 - Splitting of activities
+## October 16th, 2021 - Splitting of activities
 1. Login, Sign up, New User - Tokon
 2. Create, No. of days, Start date - Diana
 3. All habits, Edit/Delete, Comments - Elena
@@ -47,7 +47,7 @@ Maybe not make it mandatory since everyone’s busy?
 
 *Some responsibilities may have been changed.*
 
-### October 27th, 2021 
+## October 27th, 2021 
 * The project description has been updated yesterday, so any new user stories or updated user stories have been added or updated on Github
 * Goals for halfway checkpoints: login, sign up, create, all habits, edit/delete, profile, and today's list + issues with the label **Halfway Checkpoint**
 
@@ -56,7 +56,7 @@ Maybe not make it mandatory since everyone’s busy?
 * Maybe make use of UID somehow and connect it to habits?
 * Possible Firebase idea → Collection where users are documents → Each user document contains a collection of their habits
 
-### November 4th, 2021 - Some Clarifications
+## November 4th, 2021 - Some Clarifications
 * As a doer, I want to denote a habit event when I have done a habit as planned [US 02.01.01 - Habit Event #4]
   * Basically, this story means even though a habit is done, users still can
 modify the habit event.
