@@ -9,6 +9,8 @@
 ![](https://github.com/CMPUT301F21T21/detes/blob/main/wiki_images/User%20List.png)
 ![](https://github.com/CMPUT301F21T21/detes/blob/main/wiki_images/User.png)
 ---
+# Part 2 -- Update based on Feedback
+---
 # Part 3
 ---
 # Part 4
