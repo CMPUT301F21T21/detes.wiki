@@ -10,6 +10,7 @@
 ---
 ## Project
 * [Problem Description](https://github.com/CMPUT301F21T21/detes/wiki/Project-Problem-Description)
+* [Test Cases](https://github.com/CMPUT301F21T21/detes/wiki/Test-Cases)
 ---
 ### Project Part 2 -- Preparation
 * [Product Backlog](https://github.com/CMPUT301F21T21/detes/projects/1)
