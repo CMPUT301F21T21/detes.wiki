@@ -10,7 +10,7 @@
 ![](https://github.com/CMPUT301F21T21/detes/blob/main/wiki_images/User.png)
 ---
 # Part 3
-
-
-
+---
+# Part 4
+Coming Soon
 ---
