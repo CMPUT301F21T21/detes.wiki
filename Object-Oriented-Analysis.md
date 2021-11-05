@@ -10,7 +10,8 @@
 ![](https://github.com/CMPUT301F21T21/detes/blob/main/wiki_images/User.png)
 ---
 # Part 2 -- Update based on Feedback
-![](https://github.com/CMPUT301F21T21/detes/blob/main/wiki_images/CRC%20Card%20Revision.PNG)
+![](https://github.com/CMPUT301F21T21/detes/blob/main/wiki_images/CRC%20Card%20Rev1.PNG)
+![](https://github.com/CMPUT301F21T21/detes/blob/main/wiki_images/CRC%20Card%20Rev2.PNG)
 ---
 # Part 3 -- UML Diagram
 ![](https://github.com/CMPUT301F21T21/detes/blob/main/wiki_mockup_image/UML_diagram.png)
