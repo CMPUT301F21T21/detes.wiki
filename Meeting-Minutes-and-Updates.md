@@ -40,7 +40,7 @@ Maybe not make it mandatory since everyone’s busy?
 5. Profile, Request, Camera - Samuel
 6. Other user, Friends, Another user - Derek
 
-*Some responsibilities may have been changed.*
+* **Some responsibilities may have been changed.**
 ---
 # October 27th, 2021 
 * The project description has been updated yesterday, so any new user stories or updated user stories have been added or updated on Github
