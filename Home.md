@@ -9,7 +9,7 @@
 * Samuel
 ---
 ## Project
-![Problem Description](https://github.com/CMPUT301F21T21/detes/wiki/Project-Problem-Description)
+* [Problem Description](https://github.com/CMPUT301F21T21/detes/wiki/Project-Problem-Description)
 
 
 
