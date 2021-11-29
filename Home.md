@@ -14,7 +14,7 @@
 ### Project Part 2 -- Preparation
 * [Product Backlog](https://github.com/CMPUT301F21T21/detes/projects/1)
 * [Storyboard Sequences](https://github.com/CMPUT301F21T21/detes/wiki/Storyboard-Sequences#part-2)
-* [Object-Oriented Analysis using CRC Cards](https://github.com/CMPUT301F21T21/detes/wiki/Object-Oriented-Analysis#part-2----update-based-on-feedback)
+* [Object-Oriented Analysis using CRC Cards](https://github.com/CMPUT301F21T21/detes/wiki/Object-Oriented-Analysis#-1)
 * [Meeting Minutes and Updates](https://github.com/CMPUT301F21T21/detes/wiki/Meeting-Minutes-and-Updates)
 ---
 ### Project Part 2 -- Preparation -- Revison/Update based on Feedback
