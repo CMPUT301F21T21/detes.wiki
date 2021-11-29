@@ -21,7 +21,7 @@ CRC Cards
 ![](https://github.com/CMPUT301F21T21/detes/blob/main/wiki_images/CRC_Cards_Revision_4.PNG)
 ![](https://github.com/CMPUT301F21T21/detes/blob/main/wiki_images/CRC_Cards_Revision_5.PNG)
 UML Diagram
-![](https://github.com/CMPUT301F21T21/detes/blob/main/wiki_mockup_image/UML_diagram.png)
+![](https://github.com/CMPUT301F21T21/detes/blob/main/wiki_mockup_image/UML_part_3_revision.PNG)
 ---
 # Part 4
 * Coming Soon 
