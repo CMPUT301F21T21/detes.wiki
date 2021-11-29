@@ -29,7 +29,7 @@
 * [Product Backlog](https://github.com/CMPUT301F21T21/detes/projects/1?card_filter_query=label%3A%22halfway+checkpoint%22)
 * [User Interface Mockups](https://github.com/CMPUT301F21T21/detes/wiki/User-Interface-Mockups#part-3)
 * [Storyboard Sequences](https://github.com/CMPUT301F21T21/detes/wiki/Storyboard-Sequences#part-3)
-* [Object-Oriented Analysis using a UML class diagram](https://github.com/CMPUT301F21T21/detes/wiki/Object-Oriented-Analysis#part-3)
+* [Object-Oriented Analysis using a UML class diagram](https://github.com/CMPUT301F21T21/detes/wiki/Object-Oriented-Analysis#part-3----uml-diagram)
 * [Meeting Minutes and Updates](https://github.com/CMPUT301F21T21/detes/wiki/Meeting-Minutes-and-Updates)
 ---
 ### Project Part 4 -- Final Checkpoint
