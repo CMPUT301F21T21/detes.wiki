@@ -1,5 +1,5 @@
 ---
-# Part 2
+# Part 2 -- CRC Card
 ![](https://github.com/CMPUT301F21T21/detes/blob/main/wiki_images/Create%20Page.png)
 ![](https://github.com/CMPUT301F21T21/detes/blob/main/wiki_images/Edit%20Page.png)
 ![](https://github.com/CMPUT301F21T21/detes/blob/main/wiki_images/Friends.png)
@@ -15,6 +15,8 @@
 ---
 # Part 3 -- UML Diagram
 ![](https://github.com/CMPUT301F21T21/detes/blob/main/wiki_mockup_image/UML_diagram.png)
+---
+# Part 3 -- Update based on Feedback
 ---
 # Part 4
 * Coming Soon 
