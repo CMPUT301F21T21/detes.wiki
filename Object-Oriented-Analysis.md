@@ -24,5 +24,5 @@ UML Diagram
 ![](https://github.com/CMPUT301F21T21/detes/blob/main/wiki_mockup_image/UML_part_3_revision.PNG)
 ---
 # Part 4
-* Coming Soon 
+![](https://github.com/CMPUT301F21T21/detes/blob/main/wiki_mockup_image/Capture.PNG)
 ---
