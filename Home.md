@@ -20,7 +20,7 @@
 ### Project Part 2 -- Preparation -- Revison/Update based on Feedback
 * [Product Backlog](https://github.com/CMPUT301F21T21/detes/projects/1)
 * [User Interface Mockups](https://github.com/CMPUT301F21T21/detes/wiki/User-Interface-Mockups#part-2)
-* [Storyboard Sequences](https://github.com/CMPUT301F21T21/detes/wiki/Storyboard-Sequences#part-2)
+* [Storyboard Sequences](https://github.com/CMPUT301F21T21/detes/wiki/Storyboard-Sequences#-1)
 * [Object-Oriented Analysis using CRC Cards](https://github.com/CMPUT301F21T21/detes/wiki/Object-Oriented-Analysis#-1)
 * [Meeting Minutes and Updates](https://github.com/CMPUT301F21T21/detes/wiki/Meeting-Minutes-and-Updates)
 ---
