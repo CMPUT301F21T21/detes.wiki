@@ -39,6 +39,11 @@
 * [Meeting Minutes and Updates](https://github.com/CMPUT301F21T21/detes/wiki/Meeting-Minutes-and-Updates)
 ---
 ### Project Part 4 -- Final Checkpoint
-* Coming Soon
+* [Product Backlog](https://github.com/CMPUT301F21T21/detes/projects/1)
+* [User Interface Mockups](https://github.com/CMPUT301F21T21/detes/wiki/User-Interface-Mockups#part-4)
+* [Storyboard Sequences](https://github.com/CMPUT301F21T21/detes/wiki/Storyboard-Sequences#part-4)
+* [Object-Oriented Analysis using a UML class diagram](https://github.com/CMPUT301F21T21/detes/wiki/Object-Oriented-Analysis#part-4)
+* [Meeting Minutes and Updates](https://github.com/CMPUT301F21T21/detes/wiki/Meeting-Minutes-and-Updates)
+
 
 
